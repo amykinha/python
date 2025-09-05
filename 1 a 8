@@ -1,0 +1,128 @@
+
+aula 1
+
+
+[ ]
+print("I competição de programação dá Start")
+I competição de programação dá Start
+
+[ ]
+print(f"{ano} competição de programação da Start")
+II competição de programação da Start
+aula 2
+
+
+[ ]
+livro_ficcao = 8
+livro_n_ficcao = 10
+livro_infantil = 6
+
+pontos_rodrigo = livro_ficcao + livro_n_ficcao + livro_infantil
+pontos_ana = 2*livro_ficcao + 5*livro_infantil
+
+print(f"Os pontos totais do Rodrigo são {pontos_rodrigo}")
+print(f"Os pontos totais da Ana são {pontos_ana}")
+print(f"Juntos eles tem {pontos_rodrigo + pontos_ana} pontos")
+Os pontos totais do Rodrigo são 24
+Os pontos totais da Ana são 46
+Juntos eles tem 70 pontos
+aula 3
+
+
+[ ]
+total_de_figurinhas = int(input("Digite o total de figurinhas: "))
+numero_de_amigos = int(input("Digite o número de amigos: "))
+figurinhas_extras = int(input("Digite o total de figurinhas extras: "))
+
+figurinhas_amigo = total_de_figurinhas // (numero_de_amigos + 1)
+figurinhas_joao = 2 * figurinhas_amigo
+
+print(f"João recebeu {figurinhas_joao} figurinhas")
+Digite o total de figurinhas: 0
+Digite o número de amigos: 0
+Digite o total de figurinhas extras: 0
+João recebeu 0 figurinhas
+aula 4
+
+
+[ ]
+numero_de_alunos = int(input("Digite a quantidade de alunos: "))
+numero_de_monitores = int(input("Digite a quantidade de monitores: "))
+resposta_positiva = "pode ir"
+resposta_negativa = "não pode ir"
+
+if numero_de_alunos + numero_de_monitores <= 50: print(resposta_positiva) 
+else: print(resposta_negativa)
+Digite a quantidade de alunos: 25
+Digite a quantidade de monitores: 26
+não pode ir
+
+[ ]
+numero_de_alunos = int(input("Digite a quantidade de alunos: "))
+numero_de_monitores = int(input("Digite a quantidade de monitores: "))
+resposta_positiva = "pode ir"
+resposta_negativa = "não pode ir"
+
+if numero_de_alunos + numero_de_monitores +8 <= 30: print(resposta_positiva) 
+else: print(resposta_negativa)
+Digite a quantidade de alunos: 22
+Digite a quantidade de monitores: 2
+não pode ir
+ula 5
+
+
+[ ]
+P = int(input("Digite a posição da porta P (0 ou 1): "))
+R = int(input("Digite a posição da porta R (0 ou 1): "))
+if P == 0:
+    print("C")
+elif R == 1:
+    print("A")
+else:
+    print("B")
+Digite a posição da porta P (0 ou 1): 1
+Digite a posição da porta R (0 ou 1): 0
+B
+aula 6
+
+
+[ ]
+def calcula_idade_maior(idade_monica, idade_filho1, idade_filho2): 
+  idade_filho3 = idade_monica - idade_filho1 - idade_filho2
+  idade_maxima = max(idade_filho1, idade_filho2, idade_filho3)
+def calcula_idade_maior(idade_monica, idade_filho1, idade_filho2): 
+  idade_filho3 = idade_monica - idade_filho1 - idade_filho2 
+  idade_maxima = max(idade_filho1, idade_filho2, idade_filho3) 
+  return idade_filho3, idade_maxima
+resultado = calcula_idade_maior(68, 12, 30) 
+print(resultado)
+(26, 30)
+
+[ ]
+l1= 222
+l2 = 23
+l3 = 133
+l4 = 143
+l5= 442
+def maior(l1, l2, l3, l4, l5):
+  pag_maxima = max(l1, l2, l3, l4, l5) 
+  return pag_maxima
+resultado = maior
+print(resultado)
+
+Próximas etapas:
+aula 7
+
+
+[ ]
+def calcula_tabuada(numero):
+  for i in range(1, 134234578073431):
+    print(f'{numero} x {i} = {numero * i}')
+
+calcula_tabuada(23344342231111111114152)
+
+#  RECOMENDO NÃO TESTAR!
+Aula8
+
+foram feitas 3 provas, os alunos podem tirar de 1 a 5 pontos em cada. calcule as possiveis notas que um determinado aluno pode tirar. (sim, isso é uma qustão de probabilidade,não vou determinar quantos pontos esse aluno tirou em cada prova, boa sorte '-')
+
